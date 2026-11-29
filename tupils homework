@@ -1,0 +1,8 @@
+scores =("85","93","98","87","76")
+print(scores)
+#science,maths,hiostory,english,computing = subjects
+print(scores[0])
+print(scores[-1])
+print(len(scores))
+for i in scores:
+    print(i)
